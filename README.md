@@ -14,11 +14,10 @@
 
   <br><br>
 </div>
-
+<!--
 ## 📓 BLOG
-[MY BLOG](https://JKKim00.github.io/)
-
-<br>
+[MY BLOG](https://JKKim00.github.io/) <br>
+-->
 
 ## 🔍 NOW STUDYING
 - End-to-End Autonomous Driving
