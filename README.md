@@ -1,3 +1,7 @@
+<div align="right">
+  <img src="https://komarev.com/ghpvc/?username=JKKim00&color=blue" alt="Visitor Count" />
+</div>
+
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2500&pause=10000&color=F6F716&center=true&vCenter=true&width=500&lines=Welcome+to+JK's+Research+Workspace!+%F0%9F%9A%80" alt="Typing SVG" />
 
